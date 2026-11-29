@@ -1,4 +1,3 @@
-
 /* Uniwersalny reset dla elementów, aby padding i border nie wpływały na całkowity rozmiar elementu */
 * {
   box-sizing: border-box;
@@ -56,4 +55,3 @@ input {
   color: inherit;
   font-family: inherit;
 }
-reset.css. На экране.
