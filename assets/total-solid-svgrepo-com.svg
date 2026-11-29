@@ -1,2 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-<svg xmlns="http://www.w3.org/2000/svg" class="icon" style="width: 1em;height: 1em;vertical-align: middle;fill: #000000;overflow: hidden;" version="1.1" viewBox="0 0 1024 1024"><path d="M896 512H512V64C262.4 64 64 262.4 64 512s198.4 448 448 448 448-198.4 448-448h-64z" fill="#020202" /><path d="M889.6 448h64c-25.6-198.4-179.2-352-377.6-377.6V448h313.6z" fill="#020202" /></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="96" height="48" viewBox="0 0 96 48" fill="none" xmlns="http://w3.org">
+  <rect width="96" height="48" rx="24" fill="#F2F2F2" />
+  <circle cx="26" cy="18" r="1.8" fill="#1C1C1C" />
+  <circle cx="26" cy="24" r="1.8" fill="#1C1C1C" />
+  <circle cx="26" cy="30" r="1.8" fill="#1C1C1C" />
+  <circle cx="68" cy="24" r="19" fill="#D4D4D4" />
+  <text x="68" y="24" fill="#141414" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">MN</text>
+</svg>
